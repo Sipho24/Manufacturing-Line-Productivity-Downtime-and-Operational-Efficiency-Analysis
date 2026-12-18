@@ -1,2 +1,2 @@
 # Manufacturing-Line-Productivity-Downtime-and-Operational-Efficiency-Analysis
-work with a soda bottling production dataset containing information about production batches, operators, products, production start and end times, minimum batch production times and recorded downtime factors to investigate production performance, evaluate downtime patterns and identify opportunities to improve manufacturing operations.
+This project analyses a soda bottling production dataset to measure line efficiency, identify the leading causes of downtime, compare operator and product performance, and present the findings in an interactive four-page Power BI dashboard. Python (pandas, numpy, matplotlib) does the cleaning and analysis; Power BI (with DAX) does the dashboard.
