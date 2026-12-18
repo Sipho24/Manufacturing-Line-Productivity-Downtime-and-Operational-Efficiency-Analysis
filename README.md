@@ -1,0 +1,2 @@
+# Manufacturing-Line-Productivity-Downtime-and-Operational-Efficiency-Analysis
+work with a soda bottling production dataset containing information about production batches, operators, products, production start and end times, minimum batch production times and recorded downtime factors to investigate production performance, evaluate downtime patterns and identify opportunities to improve manufacturing operations.
